@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins%3Awght%40100%3B200%3B300%3B400%3B500%3B600&display=swap%27%29%3B');
+*{
+margin: 0;
+padding: 0;
+font-family: 'lucida sans', sans-serif;
+box-sizing: border-box;
+}
+
+body {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0%;
+    background-image: url('https://i.pinimg.com/1200x/ac/7d/05/ac7d05467eff8dde243e99a130445c7a.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.birthday-message{
+    background: rgba(138, 161, 196, 0.9); 
+    border-radius: 10px;
+    padding: 20px;
+    border: #edf7f8 4px solid;
+    color: rgb(96, 122, 172);
+    font-size: 24px;
+    text-align: center;
+    background-image: url('https://i.pinimg.com/1200x/d6/e3/48/d6e348f340efecdf61639df8c4bddee4.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.birthday-message form input{
+    outline: 0;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 0;
+    margin: 10px;
+    background: transparent;
+    cursor: pointer;
+    color: rgb(122, 148, 196);
+    width: 80%; 
+    max-width: 500px;
+    word-wrap: break-word;
+    
+}
+
+.birthday-message p{
+    max-width: 400px;
+    margin: 0 auto;
+    word-wrap: break-word;
+
+}
+
+.next form{
+    background: #37a8a8;
+    color: rgb(194, 111, 111);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.3s ease;
+}
+
+.container-2{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0%;
+    background-image: url('https://i.pinimg.com/736x/a4/36/00/a43600771807b52d24b60567aedaa34d.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.birthday {
+    background: rgba(138, 161, 196, 0.9); 
+    border-radius: 10px;
+    padding: 20px;
+    border: #edf7f8 4px solid;
+    color: rgb(211, 209, 96);
+    font-size: 24px;
+    text-align: center;
+    background-image: url('https://i.pinimg.com/736x/2d/37/c0/2d37c0f489e13c7edea639cb2b7572b1.jpg');
+    background-size: cover;
+    background-position: center;
+     width: 80%; 
+    max-width: 500px;
+    word-wrap: break-word;
+}
+
+.birthday p {
+    max-width: 400px;
+    margin: 0 auto;
+    word-wrap: break-word;
+}
+
+.birthday form input{
+    outline: 0;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 0;
+    margin: 10px;
+    background: transparent;
+    cursor: pointer;
+    color: rgb(223, 212, 120);
+    width: 80%; 
+    max-width: 500px;
+    word-wrap: break-word;
+  
+}
+
+.profile{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.profile-img{
+  width: 64px;       /* change to make smaller/larger */
+  height: 64px;      /* keep same as width for a perfect circle */
+  border-radius: 50%;
+  object-fit: cover; /* crops to fill the circle */
+  border: 2px solid rgba(255,255,255,0.6);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.profile-info h5{
+  margin: 0;
+  font-size: 1rem;
+  color: inherit;
+}
+
+.profile-info p{
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.birthday-message { position: relative; }
+
+.profile{
+  position: absolute;
+  bottom: 60px;
+  right: 35px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-img{
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.6);
+}
+
+.profile{
+  position: absolute;
+  left: 130px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.profile-img{
+  width: 64px;       
+  height: 64px;     
+  border-radius: 50%;
+  object-fit: cover; 
+  border: 2px solid rgba(255,255,255,0.6);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.piyuu-info h5{
+  margin: 0;
+  font-size: 1rem;
+  color: inherit;
+}
+
+.piyuu-info p{
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.birthday-message { position: relative; }
+
+.piyuu{
+  position: absolute;
+  bottom: 130px;
+  right: 490px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.piyuu-img{
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.6);
+}
+
+.birthday {
+    position: relative; 
+}
+
+.Next {
+    position: absolute;
+    top: 35px; 
+    left: 90%;
+    transform: translateX(-50%);
+    align-content: right;
+    color: #6aacb3;
+}
+
+.Back {
+    position: absolute;
+    top: 30px; 
+    left: 90%;
+    transform: translateX(-50%);
+    align-content: right;
+}
+
+
+@media (max-width: 768px) {
+    .birthday-message, .birthday {
+        max-width: 90%;
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    .birthday-message p, .birthday p {
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .profile {
+        position: static;
+        margin-top: 20px;
+        justify-content: center;
+    }
+
+    .piyuu {
+        position: static;
+        margin-top: 20px;
+        justify-content: center;
+    }
+
+    .Next, .Back {
+        position: static;
+        margin: 10px auto;
+        display: block;
+        text-align: center;
+    }
+
+    .Next input, .Back input {
+        width: auto;
+    }
+}
+
+
